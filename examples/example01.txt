@@ -1,0 +1,17 @@
+4
+##start
+start 0 3
+1 4 6
+2 4 3
+3 4 0
+4 6 0
+##end
+end 8 3
+#a comment line, should be ignored
+start-1
+start-2
+start-3
+1-end
+2-end
+3-4
+4-end
